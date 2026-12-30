@@ -5,10 +5,21 @@
 
 Orgenics had the most late deliveries (91). Aurobindo had the most deliveries over two weeks late (52). Together they accounted for 33.6% of assessed volume and 73.6% of delays. Start with a review of routes and customs records before changing supplier terms.
 
-![VendorLab web dashboard](dashboard/overview.png)
+
 
 ## Try a decision
 Choose 2014 in the year filter. Of 507 assessed deliveries, 18 were late. Reset, then use a 10% price decrease to see how spend changes at fixed volume. Which would you investigate first, frequent short delays or fewer severe ones? [Share your reasoning](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/issues/new?title=VendorLab%20feedback).
+
+
+## Dashboard walkthrough
+
+Supplier delay concentration and delivery totals
+
+[![Supplier delay concentration and delivery totals](vendor.png)](https://rohith-gargula.github.io/Rohith-gargula/)
+
+Supplier rankings, delay trends and a hypothetical discount
+
+[![Supplier rankings, delay trends and a hypothetical discount](vendor-detail.png)](https://rohith-gargula.github.io/Rohith-gargula/)
 
 ## Explore or reproduce
 Open dashboard/executive.html locally in Edge or Chrome. To rebuild from the [SCMS source](https://www.kaggle.com/datasets/divyeshardeshana/supply-chain-shipment-pricing-data), use PowerShell in this folder with Python 3.11 and internet access.
