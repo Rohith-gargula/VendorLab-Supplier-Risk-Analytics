@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "2a740de6ee374b43b218",
+  "position": {
+    "x": 650,
+    "y": 115,
+    "z": 2,
+    "height": 115,
+    "width": 295
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactDeliveries"
+                    }
+                  },
+                  "Property": "Average Delivery Value"
+                }
+              },
+              "queryRef": "FactDeliveries.Average Delivery Value",
+              "nativeQueryRef": "Average Delivery Value"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Average Delivery Value'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

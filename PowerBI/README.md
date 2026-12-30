@@ -1,0 +1,1 @@
+Open VendorLab.pbip in Power BI Desktop. This source export excludes private settings, caches and data. For refresh, place the matching five-sheet Vendor_Intelligence.xlsx workbook in C:/VendorLab/ or change the source in Power Query. See [measure notes](../PowerBI.md).

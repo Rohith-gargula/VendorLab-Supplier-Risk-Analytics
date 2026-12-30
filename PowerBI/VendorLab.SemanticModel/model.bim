@@ -1,0 +1,632 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"FactDeliveries\",\"VendorRisk\",\"DimCountry\",\"DimDate\",\"MLPerformance\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "92bc22b7-7d8c-48ee-9b8e-63d093d5d08e",
+        "fromColumn": "due",
+        "fromTable": "FactDeliveries",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      },
+      {
+        "name": "882907ed-9528-4e20-ad53-8f50113d5595",
+        "fromColumn": "country",
+        "fromTable": "FactDeliveries",
+        "toColumn": "country",
+        "toTable": "DimCountry"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "FactDeliveries",
+        "columns": [
+          {
+            "name": "shipment",
+            "dataType": "string",
+            "lineageTag": "23a9b1d7-05d9-4089-b4a9-e98dc250d146",
+            "sourceColumn": "shipment",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "vendor",
+            "dataType": "string",
+            "lineageTag": "917da488-9e51-4445-9514-2a21c7a5507a",
+            "sourceColumn": "vendor",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "country",
+            "dataType": "string",
+            "lineageTag": "982f6751-2963-4460-a8c6-78ea8107978f",
+            "sourceColumn": "country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "due",
+            "dataType": "dateTime",
+            "lineageTag": "8c7a1164-36bf-4c6e-84fb-e78acb35381f",
+            "sourceColumn": "due",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "last_due",
+            "dataType": "dateTime",
+            "lineageTag": "d5ad7964-8857-4924-ba19-62377a212d4b",
+            "sourceColumn": "last_due",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual",
+            "dataType": "dateTime",
+            "lineageTag": "a76c8e96-3a68-46f6-84c9-7f88227ecdae",
+            "sourceColumn": "actual",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cents",
+            "dataType": "int64",
+            "lineageTag": "2906a140-d0fc-443c-b1a1-7cd4b4a7235e",
+            "sourceColumn": "cents",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days",
+            "dataType": "double",
+            "lineageTag": "8a149d15-fe8c-42ac-ab22-d0ec880678ca",
+            "sourceColumn": "days",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "lineageTag": "49deca51-8a68-4e07-bd69-c4d434eb165f",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month",
+            "dataType": "int64",
+            "lineageTag": "73aa96c4-bec1-48bc-97d9-69c5f14cf95b",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month_Name",
+            "dataType": "string",
+            "lineageTag": "fecacd28-6092-4358-9c17-67add0ae6dd7",
+            "sourceColumn": "Month_Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "int64",
+            "lineageTag": "4a327a0d-f5e6-4d10-82ca-089b3be19b9b",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Procurement_Value",
+            "dataType": "double",
+            "lineageTag": "f3de03f6-b0a1-40ed-9101-bf13befac9b1",
+            "sourceColumn": "Procurement_Value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Channel",
+            "dataType": "string",
+            "lineageTag": "c9a5300f-0079-4283-97f9-1126f64e4054",
+            "sourceColumn": "Channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Delivery_Status",
+            "dataType": "string",
+            "lineageTag": "5a30c5fd-8116-40f6-a892-2341efe543e1",
+            "sourceColumn": "Delivery_Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Valid_Vendor_Delivery",
+            "dataType": "int64",
+            "lineageTag": "18453ea4-e949-45fa-b4df-83a6db5f4ee4",
+            "sourceColumn": "Valid_Vendor_Delivery",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Late_Flag",
+            "dataType": "int64",
+            "lineageTag": "d5bf3635-7015-416a-a999-df39234a1ea1",
+            "sourceColumn": "Late_Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Severe_Flag",
+            "dataType": "int64",
+            "lineageTag": "770aa487-0b5f-4690-90a6-850f66404fef",
+            "sourceColumn": "Severe_Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "On_Time_Flag",
+            "dataType": "int64",
+            "lineageTag": "fa8188b9-20ec-4cd4-94bb-de578262d500",
+            "sourceColumn": "On_Time_Flag",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Late_Value",
+            "dataType": "double",
+            "lineageTag": "8b03d84f-f8c1-450f-9a9e-ea05bcfb330d",
+            "sourceColumn": "Late_Value",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "7255e6f6-ccb5-4f3e-add7-ab5438e7d2ac",
+        "measures": [
+          {
+            "name": "Total Procurement",
+            "expression": "SUM(FactDeliveries[Procurement_Value])",
+            "formatString": "$#,0.00",
+            "lineageTag": "52a7b833-aef0-4f93-b34d-fc433a091d7f"
+          },
+          {
+            "name": "Total Deliveries",
+            "expression": "COUNTROWS(FactDeliveries)",
+            "formatString": "#,0",
+            "lineageTag": "9805f0db-2ad4-46d7-b69a-aca081260306"
+          },
+          {
+            "name": "Valid Vendor Deliveries",
+            "expression": "SUM(FactDeliveries[Valid_Vendor_Delivery])",
+            "formatString": "#,0",
+            "lineageTag": "c9646d53-cf43-4c30-af1e-62a30ab8f670"
+          },
+          {
+            "name": "Late Deliveries",
+            "expression": "SUM(FactDeliveries[Late_Flag])",
+            "formatString": "#,0",
+            "lineageTag": "7bb7023d-a9ca-4cb4-948e-e3cab74611d5"
+          },
+          {
+            "name": "Severe Delays",
+            "expression": "SUM(FactDeliveries[Severe_Flag])",
+            "formatString": "#,0",
+            "lineageTag": "45f8c064-cb5d-4bda-af7d-73c11b4da1df"
+          },
+          {
+            "name": "On Time Deliveries",
+            "expression": "SUM(FactDeliveries[On_Time_Flag])",
+            "formatString": "#,0",
+            "lineageTag": "3dd75e02-9dc8-4a1d-8e7b-3b18ecd4ca3e"
+          },
+          {
+            "name": "On Time Rate",
+            "expression": "DIVIDE([On Time Deliveries],[Valid Vendor Deliveries])",
+            "formatString": "0.00%",
+            "lineageTag": "ce5c4b8a-363f-47dc-9008-7efa44955697"
+          },
+          {
+            "name": "Late Rate",
+            "expression": "DIVIDE([Late Deliveries],[Valid Vendor Deliveries])",
+            "formatString": "0.00%",
+            "lineageTag": "3c550aba-baa9-464e-abe1-9f433ece3418"
+          },
+          {
+            "name": "Severe Delay Rate",
+            "expression": "DIVIDE([Severe Delays],[Valid Vendor Deliveries])",
+            "formatString": "0.00%",
+            "lineageTag": "a23a7385-ea89-4110-8098-eafbfa24cad1"
+          },
+          {
+            "name": "Late Value USD",
+            "expression": "SUM(FactDeliveries[Late_Value])",
+            "formatString": "$#,0.00",
+            "lineageTag": "591d69c4-3055-4780-8445-81c7f89776e0"
+          },
+          {
+            "name": "Vendor Risk Score",
+            "expression": "IF([Valid Vendor Deliveries]>=30,100*DIVIDE([Late Deliveries]+[Severe Delays],[Valid Vendor Deliveries]))",
+            "formatString": "0.00",
+            "lineageTag": "e2040705-d900-40c9-bc7d-9f18321e3610"
+          },
+          {
+            "name": "Total Vendors",
+            "expression": "CALCULATE(DISTINCTCOUNT(FactDeliveries[vendor]),FactDeliveries[Channel]=\"External Vendor\")",
+            "formatString": "#,0",
+            "lineageTag": "56363c70-38c5-4361-83d5-253ccd5bf284"
+          },
+          {
+            "name": "Total Countries",
+            "expression": "DISTINCTCOUNT(FactDeliveries[country])",
+            "formatString": "#,0",
+            "lineageTag": "f9a47fa6-925e-4d74-bfda-b53034b9b74b"
+          },
+          {
+            "name": "Average Delay Days",
+            "expression": "CALCULATE(AVERAGE(FactDeliveries[days]),FactDeliveries[Late_Flag]=1)",
+            "formatString": "0.00",
+            "lineageTag": "e9a78317-84d7-43b0-b4af-ef7de92f49c1"
+          },
+          {
+            "name": "Average Delivery Value",
+            "expression": "DIVIDE([Total Procurement],[Total Deliveries])",
+            "formatString": "$#,0.00",
+            "lineageTag": "5bee10e7-8b14-4f75-b21f-205e84a41151"
+          },
+          {
+            "name": "External Vendor Spend",
+            "expression": "CALCULATE([Total Procurement],FactDeliveries[Channel]=\"External Vendor\")",
+            "formatString": "$#,0.00",
+            "lineageTag": "bf0b8b21-bec3-45a6-bd6d-a57dc729558d"
+          },
+          {
+            "name": "Potential Savings 5 Percent",
+            "expression": "[External Vendor Spend]*0.05",
+            "formatString": "$#,0.00",
+            "lineageTag": "9e264799-0c6e-4337-86e1-79a9f5cc1d87"
+          },
+          {
+            "name": "Data Quality Conflicts",
+            "expression": "CALCULATE(COUNTROWS(FactDeliveries),FactDeliveries[Delivery_Status]=\"Date Conflict\")",
+            "formatString": "#,0",
+            "lineageTag": "eba25814-7dc0-462e-b3a7-d46c42ab0014"
+          },
+          {
+            "name": "Previous Year Spend",
+            "expression": "CALCULATE([Total Procurement],SAMEPERIODLASTYEAR(DimDate[Date]))",
+            "formatString": "$#,0.00",
+            "lineageTag": "61a420c0-df72-4be7-8afa-4b969430dc17"
+          },
+          {
+            "name": "Spend YoY Growth",
+            "expression": "DIVIDE([Total Procurement]-[Previous Year Spend],[Previous Year Spend])",
+            "formatString": "0.00%",
+            "lineageTag": "9b344c9a-8309-463a-8c38-378a811768f9"
+          },
+          {
+            "name": "Model Average Precision",
+            "expression": "AVERAGE(MLPerformance[Average_precision])",
+            "formatString": "0.00%",
+            "lineageTag": "8dd413b4-5a7f-4712-8c85-2aa40828c356"
+          },
+          {
+            "name": "Model Brier Score",
+            "expression": "AVERAGE(MLPerformance[Brier])",
+            "formatString": "0.00000",
+            "lineageTag": "525ea645-b5bf-4c5c-bb1b-f40adb173773"
+          },
+          {
+            "name": "Scenario USD",
+            "expression": "[External Vendor Spend] * SELECTEDVALUE(Discount[Rate],5) / 100",
+            "formatString": "$#,0",
+            "lineageTag": "2491d04b-2ded-4941-97e3-b5fb4dc1ae69"
+          },
+          {
+            "name": "Delivery brief",
+            "expression": "IF([Valid Vendor Deliveries]>0, FORMAT([Late Deliveries],\"#,0\") & \" late  /  \" & FORMAT([Severe Delays],\"#,0\") & \" severe\", \"No assessed deliveries\")",
+            "lineageTag": "935ed2e8-eeb2-4dca-8a8e-0fae8d31f05a"
+          },
+          {
+            "name": "Scenario brief",
+            "expression": "FORMAT(SELECTEDVALUE(Discount[Rate],5),\"0\") & \"% hypothetical discount\"",
+            "lineageTag": "4e0754e7-3e4c-4c86-832d-52ae505c3e76"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactDeliveries",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\VendorLab\\Vendor_Intelligence.xlsx\"), null, true),",
+                "    Sheet = Source{[Item=\"FactDeliveries\",Kind=\"Sheet\"]}[Data],",
+                "    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"shipment\", type text}, {\"vendor\", type text}, {\"country\", type text}, {\"due\", type datetime}, {\"last_due\", type datetime}, {\"actual\", type datetime}, {\"cents\", Int64.Type}, {\"days\", type number}, {\"Year\", Int64.Type}, {\"Month\", Int64.Type}, {\"Month_Name\", type text}, {\"Quarter\", Int64.Type}, {\"Procurement_Value\", type number}, {\"Channel\", type text}, {\"Delivery_Status\", type text}, {\"Valid_Vendor_Delivery\", Int64.Type}, {\"Late_Flag\", Int64.Type}, {\"Severe_Flag\", Int64.Type}, {\"On_Time_Flag\", Int64.Type}, {\"Late_Value\", type number}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VendorRisk",
+        "columns": [
+          {
+            "name": "vendor",
+            "dataType": "string",
+            "lineageTag": "b83b4cd7-c145-4b95-9dce-81d9dd06df29",
+            "sourceColumn": "vendor",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "assessed",
+            "dataType": "int64",
+            "lineageTag": "7aa8ecaf-2db8-476e-ab1c-5eb3b00189fe",
+            "sourceColumn": "assessed",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "late",
+            "dataType": "int64",
+            "lineageTag": "27db65a7-faaa-424e-b5ea-705ce8abe625",
+            "sourceColumn": "late",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "severe",
+            "dataType": "int64",
+            "lineageTag": "7858f6d3-78ee-4752-adc2-45802a392167",
+            "sourceColumn": "severe",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "value_usd",
+            "dataType": "double",
+            "lineageTag": "b1e887f0-004f-48ff-a949-f1e334595b24",
+            "sourceColumn": "value_usd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "on_time_pct",
+            "dataType": "double",
+            "lineageTag": "9c79879e-cd30-4062-b865-57890b8127d4",
+            "sourceColumn": "on_time_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "late_pct",
+            "dataType": "double",
+            "lineageTag": "126b70ed-4fff-4f42-bc6f-647edbf26fbe",
+            "sourceColumn": "late_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "low95",
+            "dataType": "double",
+            "lineageTag": "f6121cc7-a375-4300-b74e-263f4ed5a127",
+            "sourceColumn": "low95",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "high95",
+            "dataType": "double",
+            "lineageTag": "0f3b406e-7919-40d6-af63-32866a68b078",
+            "sourceColumn": "high95",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "severe_pct",
+            "dataType": "double",
+            "lineageTag": "15560714-4b8a-43ab-a13e-89d675952abe",
+            "sourceColumn": "severe_pct",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "score_1",
+            "dataType": "double",
+            "lineageTag": "652da25f-7a2f-4879-877d-8402a34d5e46",
+            "sourceColumn": "score_1",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "score_2",
+            "dataType": "double",
+            "lineageTag": "c3e9cb0a-4577-47c8-880e-ff239a7eb633",
+            "sourceColumn": "score_2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "score_3",
+            "dataType": "double",
+            "lineageTag": "6dd25ab7-14ed-4763-a948-d8c6f58a547f",
+            "sourceColumn": "score_3",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "59d785d6-ddad-4985-b004-1186bfe707b8",
+        "partitions": [
+          {
+            "name": "VendorRisk",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\VendorLab\\Vendor_Intelligence.xlsx\"), null, true),",
+                "    Sheet = Source{[Item=\"VendorRisk\",Kind=\"Sheet\"]}[Data],",
+                "    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"vendor\", type text}, {\"assessed\", Int64.Type}, {\"late\", Int64.Type}, {\"severe\", Int64.Type}, {\"value_usd\", type number}, {\"on_time_pct\", type number}, {\"late_pct\", type number}, {\"low95\", type number}, {\"high95\", type number}, {\"severe_pct\", type number}, {\"score_1\", type number}, {\"score_2\", type number}, {\"score_3\", type number}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimCountry",
+        "columns": [
+          {
+            "name": "country",
+            "dataType": "string",
+            "lineageTag": "7d9e2f0f-fa24-4bbb-9457-c43ad9aad8bb",
+            "sourceColumn": "country",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "336eb96b-05a9-4dc4-a44b-610a92d137d0",
+        "partitions": [
+          {
+            "name": "DimCountry",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\VendorLab\\Vendor_Intelligence.xlsx\"), null, true),",
+                "    Sheet = Source{[Item=\"DimCountry\",Kind=\"Sheet\"]}[Data],",
+                "    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"country\", type text}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDate",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "isKey": true,
+            "lineageTag": "f868508d-60f4-40f2-9770-cac8d732f9c9",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "lineageTag": "96688608-648b-441b-8bb5-7e1ce7517126",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month",
+            "dataType": "int64",
+            "lineageTag": "fbb6da2d-df37-40dd-96bd-5180a3adedb3",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month_Name",
+            "dataType": "string",
+            "lineageTag": "2d102ef9-9113-46ff-b3e6-4825f8930f5f",
+            "sortByColumn": "Month",
+            "sourceColumn": "Month_Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "int64",
+            "lineageTag": "d3a4878c-5578-46db-ad46-39a316011bb8",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none"
+          }
+        ],
+        "dataCategory": "Time",
+        "lineageTag": "45903034-1095-4ef6-9b20-3f7e1541a50a",
+        "partitions": [
+          {
+            "name": "DimDate",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\VendorLab\\Vendor_Intelligence.xlsx\"), null, true),",
+                "    Sheet = Source{[Item=\"DimDate\",Kind=\"Sheet\"]}[Data],",
+                "    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Date\", type datetime}, {\"Year\", Int64.Type}, {\"Month\", Int64.Type}, {\"Month_Name\", type text}, {\"Quarter\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MLPerformance",
+        "columns": [
+          {
+            "name": "Model",
+            "dataType": "string",
+            "lineageTag": "7a1fec08-b9a5-409b-87d4-e46cae92f587",
+            "sourceColumn": "Model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Brier",
+            "dataType": "double",
+            "lineageTag": "a1924109-3b98-4e14-bc36-9a3254c8e163",
+            "sourceColumn": "Brier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Average_precision",
+            "dataType": "double",
+            "lineageTag": "caa6b889-b59d-46e7-9de8-f188bafa3094",
+            "sourceColumn": "Average_precision",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "f38d8ee7-10d3-49d4-b0ab-17a4d22223b1",
+        "partitions": [
+          {
+            "name": "MLPerformance",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Excel.Workbook(File.Contents(\"C:\\VendorLab\\Vendor_Intelligence.xlsx\"), null, true),",
+                "    Sheet = Source{[Item=\"MLPerformance\",Kind=\"Sheet\"]}[Data],",
+                "    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Model\", type text}, {\"Brier\", type number}, {\"Average_precision\", type number}})",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Discount",
+        "columns": [
+          {
+            "name": "Rate",
+            "dataType": "int64",
+            "isNameInferred": false,
+            "lineageTag": "6b56c058-4423-4b90-b322-3dc859d3f05b",
+            "sourceColumn": "[Value]",
+            "summarizeBy": "none",
+            "type": "calculatedTableColumn"
+          }
+        ],
+        "lineageTag": "b7793f83-565c-4197-863a-a6545570d8f1",
+        "partitions": [
+          {
+            "name": "Discount",
+            "mode": "import",
+            "source": {
+              "expression": "GENERATESERIES(0, 15, 1)",
+              "type": "calculated"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "43ce146d09674f12ace0",
+  "position": {
+    "x": 650,
+    "y": 245,
+    "z": 5,
+    "height": 265,
+    "width": 610
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MLPerformance"
+                    }
+                  },
+                  "Property": "Model"
+                }
+              },
+              "queryRef": "MLPerformance.Model",
+              "nativeQueryRef": "Model",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactDeliveries"
+                    }
+                  },
+                  "Property": "Model Brier Score"
+                }
+              },
+              "queryRef": "FactDeliveries.Model Brier Score",
+              "nativeQueryRef": "Model Brier Score"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FactDeliveries"
+                  }
+                },
+                "Property": "Model Brier Score"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2014-15 test | Brier Score (fixed)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

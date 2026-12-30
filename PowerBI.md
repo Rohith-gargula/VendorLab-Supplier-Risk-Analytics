@@ -1,5 +1,5 @@
 # Power BI Desktop companion
-The four report pages cover the executive overview, supplier risk, financial scenarios and model evaluation. These are selected measures from the Windows project. The Desktop report and its local workbook are excluded.
+The four report pages cover the executive overview, supplier risk, financial scenarios and model evaluation. These are selected measures from the Windows project. [Desktop source](PowerBI/) is included. The local workbook is excluded.
 
 ## Reproduce the delivery metrics
 After running `run.py`, use this SQLite query against `data/vendorlab.db` to prepare a delivery table. Import the result as FactDeliveries. For time slicing use the scheduled year. A conflicted schedule uses the earliest due year for spend only.

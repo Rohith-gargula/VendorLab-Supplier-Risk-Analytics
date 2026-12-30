@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "d89588143322402a9ab0",
+  "position": {
+    "x": 335,
+    "y": 115,
+    "z": 1,
+    "height": 115,
+    "width": 295
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactDeliveries"
+                    }
+                  },
+                  "Property": "Valid Vendor Deliveries"
+                }
+              },
+              "queryRef": "FactDeliveries.Valid Vendor Deliveries",
+              "nativeQueryRef": "Valid Vendor Deliveries"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Valid Vendor Deliveries'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

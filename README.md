@@ -1,7 +1,7 @@
 # VendorLab | Which delivery delays deserve attention first?
 **Rohith Goud Gargula** · Independent portfolio study · SCMS, 2006–2015
 
-[**Explore the live dashboard**](https://rohith-gargula.github.io/Rohith-gargula/) · [One-page decision brief](Brief.pdf) · [Download offline dashboard](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/raw/refs/heads/main/dashboard/executive.html) · [Power BI measures](PowerBI.md) · [Model results](reports/models.csv)
+[**Explore the live dashboard**](https://rohith-gargula.github.io/Rohith-gargula/) · [One-page decision brief](Brief.pdf) · [Download offline dashboard](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/raw/refs/heads/main/dashboard/executive.html) · [Power BI project](PowerBI/) · [Power BI measures](PowerBI.md) · [Model results](reports/models.csv)
 
 Orgenics had the most late deliveries (91). Aurobindo had the most deliveries over two weeks late (52). Together they accounted for 33.6% of assessed volume and 73.6% of delays. Start with a review of routes and customs records before changing supplier terms.
 
