@@ -1,0 +1,9 @@
+.venv/
+data/
+SCMS*.csv
+reports/conflicts.csv
+.pbi/
+*.pbix
+__pycache__/
+dashboard/risk.html
+dashboard/delays.html
