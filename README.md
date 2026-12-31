@@ -1,4 +1,6 @@
 # VendorLab | Which delivery delays deserve attention first?
+
+![VendorLab-Supplier-Risk-Analytics project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/vendor-cover.svg)
 **Rohith Goud Gargula** · Independent portfolio study · SCMS, 2006–2015
 
 [**Explore the live dashboard**](https://rohith-gargula.github.io/Rohith-gargula/) · [One-page decision brief](Brief.pdf) · [Download offline dashboard](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/raw/refs/heads/main/dashboard/executive.html) · [Power BI project](PowerBI/) · [Power BI measures](PowerBI.md) · [Model results](reports/models.csv)
@@ -15,11 +17,21 @@ Choose 2014 in the year filter. Of 507 assessed deliveries, 18 were late. Reset,
 
 Supplier delay concentration and delivery totals
 
+<details>
+<summary>View Supplier delay concentration and delivery totals</summary>
+
 [![Supplier delay concentration and delivery totals](vendor.png)](https://rohith-gargula.github.io/Rohith-gargula/)
+
+</details>
 
 Supplier rankings, delay trends and a hypothetical discount
 
+<details>
+<summary>View Supplier rankings, delay trends and a hypothetical discount</summary>
+
 [![Supplier rankings, delay trends and a hypothetical discount](vendor-detail.png)](https://rohith-gargula.github.io/Rohith-gargula/)
+
+</details>
 
 ## Explore or reproduce
 Open dashboard/executive.html locally in Edge or Chrome. To rebuild from the [SCMS source](https://www.kaggle.com/datasets/divyeshardeshana/supply-chain-shipment-pricing-data), use PowerShell in this folder with Python 3.11 and internet access.
